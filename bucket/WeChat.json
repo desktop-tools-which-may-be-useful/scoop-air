@@ -1,5 +1,5 @@
 {
-    "version": "4.2.0.53",
+    "version": "4.2.1.11",
     "description": "Free messaging and calling app by Tencent",
     "homepage": "https://pc.weixin.qq.com/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.0.exe#/dl.7z",
-            "hash": "a463110fed2dad8f27a313a1e5118cfbbe8b9de2b9296db8015a496e07191052"
+            "url": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.1.exe#/dl.7z",
+            "hash": "16110060d2d086070ffaccdc8cd276cdd90853c324a89653f738437fe9bad2af"
         }
     },
     "installer": {
