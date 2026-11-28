@@ -1,13 +1,13 @@
 {
     "homepage": "https://www.todesk.com/",
     "description": "A remote control software",
-    "version": "5.3.1.0",
+    "version": "5.4.0.0",
     "license": {
         "identifier": "Proprietary",
         "url": "https://www.todesk.com/licence.html"
     },
-    "url": "https://dl.todesk.com/irrigation/ToDesk_5.3.1.0.exe#/dl.7z",
-    "hash": "faac885d793ffcffef9d0e4c7e50c8c41835ddecae35b0f5e22235bdf6c3c30e",
+    "url": "https://dl.todesk.com/irrigation/ToDesk_5.4.0.0.exe#/dl.7z",
+    "hash": "315b2e44ca7a86339b0306246b36c2532272cbf8ea1cb74592c0fee6bacc4bfb",
     "bin": [
         [
             "ToDesk.exe",
