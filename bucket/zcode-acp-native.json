@@ -1,5 +1,5 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Native ACP stdio bridge and Martty-based terminal front end for ZCode",
   "homepage": "https://github.com/desktop-tools-which-may-be-useful/zcode-acp-native",
   "license": "Apache-2.0",
@@ -11,16 +11,16 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/desktop-tools-which-may-be-useful/zcode-acp-native/releases/download/v0.2.1/zcode-acp-native-x86_64-windows.zip",
-      "hash": "f8186e32ab742afa42777544de416a80387b2cbd6de7c3622b2781b4c11157d1",
+      "url": "https://github.com/desktop-tools-which-may-be-useful/zcode-acp-native/releases/download/v0.2.2/zcode-acp-native-x86_64-windows.zip",
+      "hash": "5e81a48a3b2639569aa525ddb9364e7e070cdd28bd146977e03e8044a8c4f16e",
       "bin": [
         ["zcode-acp-native.exe", "zcode-acp-native"],
         ["zcode-acp-tui.ps1", "zcode-acp-tui"]
       ]
     },
     "arm64": {
-      "url": "https://github.com/desktop-tools-which-may-be-useful/zcode-acp-native/releases/download/v0.2.1/zcode-acp-native-aarch64-windows.zip",
-      "hash": "d3e315b54ee7a05cd6dc1fee1b85682caf93841e03c1dbc90d5ced1dad4eabdc",
+      "url": "https://github.com/desktop-tools-which-may-be-useful/zcode-acp-native/releases/download/v0.2.2/zcode-acp-native-aarch64-windows.zip",
+      "hash": "00d9bf4c983fabd998ce3fcd3a1a227287592e6e56be439028db8d360b11d185",
       "bin": [
         ["zcode-acp-native.exe", "zcode-acp-native"]
       ]
