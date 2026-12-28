@@ -1,5 +1,5 @@
 {
-    "version": "0.61.0",
+    "version": "0.62.0",
     "description": "Real-time two-way speech translation for bilingual meetings, cloud or fully offline. Registers itself as a virtual microphone, so Zoom, Meet, Teams and any other app hears the translated speech.",
     "homepage": "https://sokuji.kizuna.ai/",
     "license": {
@@ -13,8 +13,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.61.0/Sokuji-0.61.0-full.nupkg",
-            "hash": "18d1053da4880fdaf0064fed8272f0bfdd905960214cd074bc07562ecd561784"
+            "url": "https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0-full.nupkg",
+            "hash": "32372ef3454502fac8788d1108ff352f2ec7cb5d320f2ad8b981c7104720f0fe"
         }
     },
     "extract_dir": "lib\\net45",
